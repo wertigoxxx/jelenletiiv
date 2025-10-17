@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="82">
+    <author>ManualAttach Mod</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Manual Attach</en>
+        <de>Manuelles Anhängen</de>
+        <hu>Manuális Csatolás</hu>
+    </title>
+    <description>
+        <en><![CDATA[Manual Attach Mode for FS25
+        
+This mod allows you to manually attach and detach implements.
+You need to position your tractor close enough to the implement to attach it.
+
+Controls:
+- Press the attach key when near an implement to attach
+- The mod will check if you are close enough and properly aligned
+- Works with all standard attacher joints
+        ]]></en>
+        <de><![CDATA[Manueller Anhänge-Modus für FS25
+        
+Dieses Mod ermöglicht es, Anbaugeräte manuell anzuhängen und abzuhängen.
+Sie müssen Ihren Traktor nahe genug am Anbaugerät positionieren, um es anzuhängen.
+
+Steuerung:
+- Drücken Sie die Anhängetaste in der Nähe eines Anbaugeräts
+- Das Mod prüft, ob Sie nahe genug und richtig ausgerichtet sind
+- Funktioniert mit allen Standard-Anhängekupplungen
+        ]]></de>
+        <hu><![CDATA[Manuális Csatolás Mód FS25-höz
+        
+Ez a mod lehetővé teszi a munkagépek manuális csatolását és lecsatolását.
+A traktort elég közel kell pozícionálni a munkagéphez a csatoláshoz.
+
+Vezérlés:
+- Nyomja meg a csatolás gombot, amikor egy munkagép közelében van
+- A mod ellenőrzi, hogy elég közel van-e és megfelelően igazított
+- Minden szabványos csatlakozóval működik
+        ]]></hu>
+    </description>
+    
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    
+    <extraSourceFiles>
+        <sourceFile filename="ManualAttach.lua"/>
+    </extraSourceFiles>
+    
+    <inputBinding>
+        <actionBinding action="MANUAL_ATTACH_TOGGLE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_x" axisComponent="+" neutralInput="0" index="1"/>
+        </actionBinding>
+    </inputBinding>
+    
+    <actions>
+        <action name="MANUAL_ATTACH_TOGGLE" category="VEHICLE" ignoreComboMask="false"/>
+    </actions>
+</modDesc>
